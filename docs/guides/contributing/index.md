@@ -343,37 +343,37 @@ $ μπορούμε να χρησιμοποιήσουμε το $
 
 Παράδειγμα σύνταξης:
 
-    [Εγκατάσταση Λογισμικού](../../ubuntu/software.md)
+    [Απομακρυσμένη πρόσβαση](../remote-access/index.md)
 
 Αποτέλεσμα:
 
-[Εγκατάσταση Λογισμικού](../../ubuntu/software.md)
+[Απομακρυσμένη πρόσβαση](../remote-access/index.md)
 
 !!! info "Πληροφορία"
     Όταν θέλουμε να αναφερθούμε σε ***Περιεχόμενα σελίδας*** συγκεκριμένου `.md`, τότε πρέπει να προσθέσουμε και την αντίστοιχη ενότητα.
 
-    Π.χ. για την ενότητα `## Χρήση του Synaptic`:
+    Π.χ. για την ενότητα `## Rustdesk`:
 
     Παράδειγμα σύνταξης:
 
-        [Εγκατάσταση Λογισμικού - Χρήση του Synaptic](../../ubuntu/software.md#χρήση-του-synaptic)
+        [Απομακρυσμένη πρόσβαση - Rustdesk](../remote-access/index.md#rustdesk)
 
     Αποτέλεσμα:
 
-    [Εγκατάσταση Λογισμικού - Χρήση του Synaptic](../../ubuntu/software.md#χρήση-του-synaptic)
+    [Απομακρυσμένη πρόσβαση - Rustdesk](../remote-access/index.md#rustdesk)
 
 !!! tip "Χρήσιμο"
-    Όταν θέλουμε να αλλάξουμε το **προεπιλεγμένο path** με το οποίο αναφερόμαστε σε συγκεκριμένη ενότητα, έτσι ώστε να παραχθεί και αντίστοιχο URL, τότε στον ορισμό της αντίστοιχης ενότητας προσθέτουμε στο τέλος: `{#specified-a-name}`.
+    Όταν θέλουμε να αλλάξουμε τον **προεπιλεγμένο τίτλο** με τον οποίο αναφερόμαστε σε συγκεκριμένη ενότητα, έτσι ώστε να παραχθεί και αντίστοιχο URL, τότε στον ορισμό της αντίστοιχης ενότητας προσθέτουμε στο τέλος: `{#custom-title}`.
 
-    Π.χ. Η αναφορά στην ενότητα ***Χρήση του Synaptic*** με διαφορετικό path, γίνεται ως εξής:
+    Π.χ. Η αναφορά στην ενότητα ***Εξωτερική IP*** με διαφορετικό τίτλο, γίνεται ως εξής:
 
-    Στο `software.md`, η γραμμή `## Χρήση του Synaptic` αλλάζει ως εξής:
+    Στο `remote-access/index.md`, η γραμμή `## Εξωτερική IP` αλλάζει ως εξής:
 
-    `## Χρήση του Synaptic {#use-of-synaptic}`
+    `## Εξωτερική IP {#external-ip}`
 
     Έτσι πλέον η αναφορά στην συγκεκριμένο αρχείο/ενότητα γίνεται ως εξής:
 
-        [Εγκατάσταση Λογισμικού - Χρήση του Synaptic](../../ubuntu/software.md#use-of-synaptic)
+        [Απομακρυσμένη πρόσβαση - Εξωτερική IP](../remote-access/index.md#external-ip)
 
 
 ## Εξωτερικός σύνδεσμος
@@ -405,42 +405,3 @@ $ μπορούμε να χρησιμοποιήσουμε το $
     Αποτέλεσμα:
 
     [LiveCdRecovery - Lost Password](https://help.ubuntu.com/community/LiveCdRecovery#Lost_Password){.md-button}
-
-## Tests
-
-Ignore these, they're just tests. You can see the source code [on github](https://github.com/ltsp/el.ltsp.org/blob/main/docs/guides/contributing/index.md?plain=1).
-
-### Blockquote admonitions
-
-> [NOTE]
-> Admonitions can be easily implemented with special links as the first lines
-> of blockquotes. They can *optionally* use a two-space-break at EOL, so that
-> they display better on github.
-
-<br>
-
-> [Σημείωση]
-> Since the CSS is based on the link and not on the link-reference text,
-> localized text can be used for admonitions.
-
-<br>
-
-> [A note with a custom **and even `formatted`** title][NOTE]  
-> Additionally, custom titles can be used as well.
-
-<br>
-
-> [!NOTE]
-> Finally, by using e.g. `[!NOTE]`, they can support content that has been
-> written for the Microsoft doc pack.
-
-[link-reference-definitions]: https://github.github.com/gfm/#link-reference-definitions
-[NOTE]: #md-note "This is a note in English"
-[Σημείωση]: #md-note "This is a note in Greek"
-[!NOTE]: #md-note
-
-[link-reference-definitions]: https://github.github.com/gfm/#link-reference-definitions
-[✔]: ../../images/v.svg
-[✖]: ../../images/x.svg
-[⋮]: ../../images/ellipsis-v-icon.svg
-[≡]: ../../images/hamburger-icon.svg
